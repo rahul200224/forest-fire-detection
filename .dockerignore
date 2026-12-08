@@ -1,0 +1,9 @@
+data/
+data_old/
+data_official/
+Forest Fire Dataset/
+.venv/
+.venv-1/
+.git/
+__pycache__/
+reports/
